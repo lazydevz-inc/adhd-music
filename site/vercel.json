@@ -13,6 +13,11 @@
       "permanent": false
     },
     {
+      "source": "/music/:file",
+      "destination": "https://github.com/lazydevz-inc/adhd-music/releases/download/music/:file",
+      "permanent": false
+    },
+    {
       "source": "/github",
       "destination": "https://github.com/lazydevz-inc/adhd-music",
       "permanent": false
