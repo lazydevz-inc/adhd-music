@@ -4,6 +4,8 @@ Plain, steady music for focused work. A free menu bar app for macOS, made for pe
 
 **Download:** https://adhdmusic.app/download (free, about 460 MB, macOS 26 or later, Apple silicon)
 
+**Buy me a coffee:** https://adhdmusic.app/support?from=github (new songs every month are paid for by listeners who buy a coffee)
+
 
 <img src="site/assets/main-en.png" alt="The ADHD Music player" width="320">
 

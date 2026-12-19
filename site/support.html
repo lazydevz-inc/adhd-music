@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buy me a coffee · ADHD Music</title>
+<meta name="description" content="ADHD Music is free and open source. New focus songs arrive every month, paid for by listeners who buy a coffee.">
+<link rel="canonical" href="https://adhdmusic.app/support">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADHD Music">
+<meta property="og:url" content="https://adhdmusic.app/support">
+<meta property="og:title" content="Buy me a coffee · ADHD Music">
+<meta property="og:description" content="Keep new songs coming. About $40 a month keeps ADHD Music going.">
+<meta property="og:image" content="https://adhdmusic.app/og-3.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{--ink:#14161A;--ink2:#3F4249;--mute:#5B5E66;--faint:#6B6F76;--hair:#E6E8EB;--card:#F3F5F8;--seg:#E4E7EB;--tile:#FFFFFF;--on:#FFFFFF;--teal-t:#1F7F90;--teal-h:#196E7C;--bg:#FFFFFF;--ring:#FFFFFF;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--ink:#F1F2F4;--ink2:#C8CBD0;--mute:#9DA1A8;--faint:#8D9198;--hair:#2A2C31;--card:#17181B;--seg:#232529;--tile:#232529;--on:#2E3035;--teal-t:#5CC2D2;--teal-h:#1C7A89;--bg:#0E0F11;--ring:#17181B}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.bar,.wrap,.foot{max-width:1200px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.bar{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+.home{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.home img{width:32px;height:32px}
+.bar .q{font-size:15px;color:var(--mute)}
+.q:hover,.q:focus-visible,.inl:hover,.inl:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 440px;grid-template-areas:"head card" "where card";column-gap:72px;padding-top:40px;padding-bottom:48px}
+.head{grid-area:head} .where{grid-area:where} .card{grid-area:card}
+h1{font-size:60px;line-height:1.03;letter-spacing:-.035em;margin:0 0 20px;font-weight:800;text-wrap:balance}
+.lead{font-size:20px;line-height:1.5;color:var(--ink2);margin:0 0 32px;max-width:560px;text-wrap:pretty}
+.where{display:flex;flex-direction:column;gap:18px}
+.row{display:flex;gap:16px;align-items:flex-start}
+.ic{width:40px;height:40px;border-radius:11px;background:var(--card);display:flex;align-items:center;justify-content:center;flex:none;color:var(--teal-t)}
+.row b{display:block;font-size:17px;margin-bottom:2px}
+.row span{display:block;font-size:15px;color:var(--mute);line-height:1.45}
+.covers{display:flex;margin:2px 0 4px 56px}
+.covers img{width:54px;height:54px;border-radius:10px;object-fit:cover;margin-right:-10px;box-shadow:0 0 0 2px var(--ring),0 6px 14px rgba(0,0,0,.14)}
+.card{border-radius:22px;background:var(--card);padding:26px 26px 22px;display:flex;flex-direction:column;gap:18px;align-self:start}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--seg);border-radius:12px;padding:4px}
+.seg button{font:inherit;border:0;background:none;cursor:pointer;padding:9px 0;font-size:16px;font-weight:600;color:var(--mute);border-radius:9px}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--on);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.amts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.amts button{font:inherit;border:0;cursor:pointer;background:var(--tile);border-radius:12px;padding:12px 0 10px;font-size:18px;font-weight:700;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:4px;transition:background-color .15s ease}
+.amts button:hover{background:var(--on)}
+.amts .cups{display:flex;gap:1px;height:20px;color:var(--teal-t)}
+.amts button[aria-pressed=true]{background:var(--teal-t);color:#fff}
+.amts button[aria-pressed=true] .cups{color:#fff}
+.once-note{margin:0;font-size:15px;color:var(--ink2);text-align:center;line-height:1.5}
+.btn{height:56px;padding:0 16px;border-radius:999px;background:var(--teal-t);color:#fff;font-size:clamp(14px,4.5vw,19px);white-space:nowrap;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 8px 22px rgba(31,127,144,.28);transition:background-color .2s ease}
+.btn:hover,.btn:focus-visible{background:var(--teal-h)}
+@media (prefers-color-scheme:dark){.btn{color:#0E0F11} .amts button[aria-pressed=true]{color:#0E0F11} .amts button[aria-pressed=true] .cups{color:#0E0F11} .btn:hover,.btn:focus-visible{color:#fff}}
+.small{margin:0;font-size:13.5px;color:var(--faint);text-align:center;line-height:1.5}
+.free{margin:0;font-size:15px;color:var(--ink2);text-align:center}
+.manage{margin:0;font-size:14px;color:var(--mute);text-align:center}
+.inl{white-space:nowrap;text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:3px}
+.foot{padding-top:8px;padding-bottom:40px;font-size:13.5px;color:var(--faint);display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.foot nav{display:flex;gap:22px}
+@media (max-width:920px){
+  .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "card" "where";row-gap:36px;padding-top:16px}
+  h1{font-size:44px} .lead{font-size:18px;margin-bottom:0}
+}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture register register_once unregister identify reset get_distinct_id get_session_id startSessionRecording stopSessionRecording opt_in_capturing opt_out_capturing has_opted_out_capturing set_config".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_rSmjaBgCTVpeoZ4uNE7SBmyA5mBSHBGUWAxnZKjBFxm3', {
+  api_host: '/ingest',
+  ui_host: 'https://us.posthog.com',
+  persistence: 'memory',
+  person_profiles: 'identified_only',
+  capture_pageview: true,
+  capture_pageleave: true,
+  autocapture: true,
+  disable_surveys: true,
+  session_recording: { maskAllInputs: true },
+  before_send: function (e) { if (e && e.properties) e.properties.automated = navigator.webdriver === true; return e; }
+});
+</script>
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="/"><img src="/apple-touch-icon.png" alt="" width="32" height="32">ADHD Music</a>
+  <a class="q" id="dl-support" href="/download">Download for Mac</a>
+</header>
+<main class="wrap">
+  <div class="head">
+    <h1>Keep new songs<br>coming.</h1>
+    <p class="lead">ADHD Music is free and open source. One person with ADHD makes it, and new focus songs arrive every month. About $40 a month keeps it going, paid by listeners who buy a coffee.</p>
+  </div>
+  <div class="where">
+    <div class="row"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div><div><b>New songs, every month</b><span>About $11 a month to make them, and about $3 for each song that makes the cut. 27 so far.</span></div></div>
+    <div class="covers"><img src="/assets/covers/62cd0067.jpg" alt="" width="54" height="54" loading="lazy" decoding="async"><img src="/assets/covers/2523da49.jpg" alt="" width="54" height="54" loading="lazy" decoding="async"><img src="/assets/covers/798523fd.jpg" alt="" width="54" height="54" loading="lazy" decoding="async"><img src="/assets/covers/6e0ab247.jpg" alt="" width="54" height="54" loading="lazy" decoding="async"><img src="/assets/covers/fe751c3b.jpg" alt="" width="54" height="54" loading="lazy" decoding="async"></div>
+    <div class="row"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><div><b>A download your Mac trusts</b><span>Apple signing and notarization, $99 a year.</span></div></div>
+    <div class="row"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><div><b>Updates that just arrive</b><span>The site, the domain and every update, about $2 a month.</span></div></div>
+  </div>
+  <div class="card" id="tip-card">
+    <div class="seg" role="group" aria-label="How often">
+      <button type="button" data-mode="monthly" aria-pressed="true">Monthly</button>
+      <button type="button" data-mode="once" aria-pressed="false">Once</button>
+    </div>
+    <div class="amts" role="group" aria-label="How many coffees">
+      <button type="button" data-amt="5" aria-pressed="true"><span class="cups"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.2 1 1.2 1 2.4M12 3c0 1.2 1 1.2 1 2.4"/></svg></span>$5</button>
+      <button type="button" data-amt="10" aria-pressed="false"><span class="cups"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.2 1 1.2 1 2.4M12 3c0 1.2 1 1.2 1 2.4"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.2 1 1.2 1 2.4M12 3c0 1.2 1 1.2 1 2.4"/></svg></span>$10</button>
+      <button type="button" data-amt="15" aria-pressed="false"><span class="cups"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.2 1 1.2 1 2.4M12 3c0 1.2 1 1.2 1 2.4"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.2 1 1.2 1 2.4M12 3c0 1.2 1 1.2 1 2.4"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.2 1 1.2 1 2.4M12 3c0 1.2 1 1.2 1 2.4"/></svg></span>$15</button>
+    </div>
+    <p class="once-note" hidden>You choose the amount on the next page.<br>A coffee is $5.</p>
+    <a class="btn" id="tip-go" href="https://buy.stripe.com/fZu14m5OoeWz21RaLXgEg00?client_reference_id=site-support">Buy me a coffee a month · $5</a>
+    <p class="small" id="tip-small">Apple Pay, Google Pay or card · No account<br>Secure checkout by Stripe · Cancel anytime</p>
+    <p class="free">Free and open source either way.</p>
+    <p class="manage">Already buying monthly? <a class="inl" id="tip-manage" href="https://billing.stripe.com/p/login/fZu14m5OoeWz21RaLXgEg00">Manage or cancel</a></p>
+  </div>
+</main>
+<footer class="foot">
+  <span>Payments go to lazydevz Inc., which makes ADHD Music. They are tips for the songs and the app, not tax-deductible donations.</span>
+  <nav><a class="q" href="/">Home</a><a class="q" href="/privacy">Privacy</a><a class="q" href="https://github.com/lazydevz-inc/adhd-music">GitHub</a></nav>
+</footer>
+<script>
+(function () {
+  var L = {"m5": "https://buy.stripe.com/fZu14m5OoeWz21RaLXgEg00", "m10": "https://buy.stripe.com/aFafZggt2dSv9uj4nzgEg01", "m15": "https://buy.stripe.com/bJe6oG3GgdSv5e37zLgEg02", "once": "https://buy.stripe.com/9B67sK3Gg29N5e3bQ1gEg03"};
+  var raw = new URLSearchParams(location.search).get('from') || '';
+  var from = /^[a-z0-9-]{1,40}$/.test(raw) ? raw : 'site-support';
+  var mode = 'monthly', amt = 5;
+  var card = document.getElementById('tip-card'), go = document.getElementById('tip-go');
+  var amts = card.querySelector('.amts'), note = card.querySelector('.once-note'), small = document.getElementById('tip-small');
+  var label = {5: 'Buy me a coffee a month · $5', 10: 'Buy me 2 coffees a month · $10', 15: 'Buy me 3 coffees a month · $15'};
+  function draw() {
+    card.querySelectorAll('[data-mode]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.mode === mode)); });
+    card.querySelectorAll('[data-amt]').forEach(function (b) { b.setAttribute('aria-pressed', String(Number(b.dataset.amt) === amt)); });
+    var once = mode === 'once';
+    amts.hidden = once; note.hidden = !once;
+    go.textContent = once ? 'Buy me a coffee · once' : label[amt];
+    go.href = (once ? L.once : L['m' + amt]) + '?client_reference_id=' + encodeURIComponent(from);
+    small.innerHTML = once ? 'Apple Pay, Google Pay or card · No account<br>Secure checkout by Stripe' : 'Apple Pay, Google Pay or card · No account<br>Secure checkout by Stripe · Cancel anytime';
+  }
+  card.addEventListener('click', function (ev) {
+    var b = ev.target.closest('button');
+    if (!b) return;
+    if (b.dataset.mode) mode = b.dataset.mode;
+    if (b.dataset.amt) amt = Number(b.dataset.amt);
+    draw();
+  });
+  function send(name, props) { try { if (window.posthog && window.posthog.capture) window.posthog.capture(name, props); } catch (e) {} }
+  send('support_viewed', { from: from });
+  go.addEventListener('click', function () { send('coffee_checkout_clicked', { from: from, plan: mode === 'once' ? 'once' : 'monthly-' + amt }); });
+  document.getElementById('tip-manage').addEventListener('click', function () { send('coffee_manage_clicked', { from: from }); });
+  draw();
+})();
+</script>
+</body>
+</html>
