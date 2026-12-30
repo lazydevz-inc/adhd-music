@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ideas · ADHD Music</title>
-<meta name="description" content="Tell us what would help you focus, and see what we are making for ADHD Music.">
+<meta name="description" content="Ask for a style of song or a feature, and see what’s coming to ADHD Music.">
 <link rel="canonical" href="https://adhdmusic.app/ideas">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ADHD Music">
 <meta property="og:url" content="https://adhdmusic.app/ideas">
-<meta property="og:title" content="Build it with us · ADHD Music">
-<meta property="og:description" content="Tell us what would help you focus, and see what we are making.">
+<meta property="og:title" content="Got an idea? · ADHD Music">
+<meta property="og:description" content="Ask for a style of song or a feature, and see what’s coming.">
 <meta property="og:image" content="https://adhdmusic.app/og-3.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -95,29 +95,29 @@ posthog.init('phc_rSmjaBgCTVpeoZ4uNE7SBmyA5mBSHBGUWAxnZKjBFxm3', {
 <main>
 <div class="wrap">
   <div>
-    <h1>Build it<br>with us.</h1>
-    <p class="lead">Tell us what would help you focus, or what got in the way. The person who makes the app reads every idea, and the ones we build show up below.</p>
+    <h1>Hi, I’m Sang.<br>Got an idea?</h1>
+    <p class="lead">I have ADHD, and I make this app on my own. Ask for a style of song, or tell me what bugs you. I read every message.</p>
   </div>
   <div class="card">
     <form id="idea-form" novalidate>
       <label for="idea-text">Your idea</label>
-      <textarea id="idea-text" name="text" maxlength="2000" placeholder="A song style, a sound, a feature, something that got in the way…"></textarea>
+      <textarea id="idea-text" name="text" maxlength="2000" placeholder="More songs like Plain Loop…"></textarea>
       <label for="idea-email">Email <span>(optional)</span></label>
       <input id="idea-email" name="email" type="email" maxlength="200" autocomplete="email" placeholder="you@example.com" aria-describedby="idea-hint">
       <p class="hint" id="idea-hint">Only if you’d like a reply.</p>
       <div class="trap" aria-hidden="true"><label for="idea-site">Leave this empty</label><input id="idea-site" name="website" tabindex="-1" autocomplete="off"></div>
       <p class="say" id="idea-say" role="alert" hidden></p>
-      <button class="btn" id="idea-send" type="submit">Send idea</button>
+      <button class="btn" id="idea-send" type="submit">Send</button>
     </form>
     <div class="done" id="idea-done" tabindex="-1" hidden>
-      <h2>Got it. Thank you.</h2>
-      <p>If we build it, you’ll see it on this page.</p>
+      <h2>Thanks, got it.</h2>
+      <p>If I add it, you’ll see it on this page.</p>
       <button class="again" id="idea-again" type="button">Send another idea</button>
     </div>
   </div>
 </div>
 <div class="board">
-  <h2>What we’re making</h2>
+  <h2>Roadmap</h2>
   <div class="cols"><section><h3>Now</h3><ul><li><b>New songs for January</b><span>Plain loops, made for long focus</span></li></ul></section><section><h3>Shipped</h3><ul><li><b>Suggest an idea from the app</b><span>1.0.9 · December 30</span></li><li><b>Visualizer apps no longer pause the music</b><span>1.0.8 · December 27</span></li><li><b>Buy me a coffee</b><span>1.0.7 · December 19</span></li><li><b>Pauses when both earbuds are out</b><span>1.0.6 · December 8</span></li><li><b>Plays again when an earbud goes back in</b><span>1.0.5 · December 6</span></li></ul></section></div>
 </div>
 </main>
@@ -148,7 +148,7 @@ posthog.init('phc_rSmjaBgCTVpeoZ4uNE7SBmyA5mBSHBGUWAxnZKjBFxm3', {
         form.reset(); form.hidden = true; done.hidden = false; done.focus();
       })
       .catch(function () { tell('It didn’t send. Your idea is still here, so try again.'); })
-      .then(function () { btn.disabled = false; btn.textContent = 'Send idea'; });
+      .then(function () { btn.disabled = false; btn.textContent = 'Send'; });
   });
   $('idea-again').addEventListener('click', function () { done.hidden = true; form.hidden = false; text.focus(); });
 })();
