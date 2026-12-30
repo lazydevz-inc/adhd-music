@@ -6,6 +6,8 @@ Plain, steady music for focused work. A free menu bar app for macOS, made for pe
 
 **Buy me a coffee:** https://adhdmusic.app/support?from=github (new songs every month are paid for by listeners who buy a coffee)
 
+**Ideas:** https://adhdmusic.app/ideas?from=github (tell us what would help you focus, and see what we are making)
+
 
 <img src="site/assets/main-en.png" alt="The ADHD Music player" width="320">
 

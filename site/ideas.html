@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ideas · ADHD Music</title>
+<meta name="description" content="Tell us what would help you focus, and see what we are making for ADHD Music.">
+<link rel="canonical" href="https://adhdmusic.app/ideas">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADHD Music">
+<meta property="og:url" content="https://adhdmusic.app/ideas">
+<meta property="og:title" content="Build it with us · ADHD Music">
+<meta property="og:description" content="Tell us what would help you focus, and see what we are making.">
+<meta property="og:image" content="https://adhdmusic.app/og-3.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{--ink:#14161A;--ink2:#3F4249;--mute:#5B5E66;--faint:#6B6F76;--hair:#E6E8EB;--card:#F3F5F8;--field:#FFFFFF;--ph:#73777E;--teal-t:#1F7F90;--teal-h:#196E7C;--on-teal:#FFFFFF;--warn:#B3261E;--bg:#FFFFFF;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--ink:#F1F2F4;--ink2:#C8CBD0;--mute:#9DA1A8;--faint:#8D9198;--hair:#2A2C31;--card:#17181B;--field:#232529;--ph:#8D9198;--teal-t:#5CC2D2;--teal-h:#7AD0DD;--on-teal:#0E0F11;--warn:#FF8A80;--bg:#0E0F11}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.bar,.wrap,.board,.foot{max-width:1200px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.bar{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+.home{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.home img{width:32px;height:32px}
+.bar .q{font-size:15px;color:var(--mute)}
+.q:hover,.q:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 480px;gap:72px;padding-top:40px;padding-bottom:64px}
+h1{font-size:60px;line-height:1.03;letter-spacing:-.035em;margin:0 0 20px;font-weight:800}
+.lead{font-size:20px;line-height:1.5;color:var(--ink2);margin:0;max-width:520px;text-wrap:pretty}
+.card{border-radius:22px;background:var(--card);padding:26px;align-self:start}
+form{display:flex;flex-direction:column}
+label{font-size:15px;line-height:20px;font-weight:600;margin-bottom:8px}
+label span{font-weight:400;color:var(--mute)}
+textarea,input{font:inherit;color:var(--ink);background:var(--field);border:0;border-radius:14px;padding:13px 16px;width:100%;outline:2px solid transparent;outline-offset:0;transition:outline-color .15s ease}
+textarea{min-height:148px;resize:vertical;margin-bottom:18px}
+input{height:50px}
+textarea:focus,input:focus{outline-color:var(--teal-t)}
+::placeholder{color:var(--ph);opacity:1}
+.hint{margin:8px 0 0;font-size:14px;line-height:20px;color:var(--faint)}
+.say{margin:14px 0 0;font-size:15px;line-height:20px;color:var(--warn)}
+.btn{font:inherit;border:0;cursor:pointer;height:56px;margin-top:20px;border-radius:999px;background:var(--teal-t);color:var(--on-teal);font-size:19px;font-weight:600;box-shadow:0 8px 22px rgba(31,127,144,.28);transition:background-color .2s ease,opacity .2s ease}
+.btn:hover,.btn:focus-visible{background:var(--teal-h)}
+.btn[disabled]{opacity:.6;cursor:default}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.done:focus{outline:none}
+.done h2{margin:0 0 6px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.done p{margin:0 0 18px;color:var(--ink2)}
+.again{font:inherit;border:0;background:none;padding:0;cursor:pointer;font-weight:600;color:var(--teal-t)}
+.again:hover,.again:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.board{padding-bottom:64px}
+.board h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:0 0 20px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cols section{border-top:2px solid var(--hair);padding-top:14px}
+.cols h3{margin:0 0 12px;font-size:15px;line-height:20px;font-weight:700;color:var(--mute)}
+.cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.cols li{padding:14px 16px;border-radius:14px;background:var(--card)}
+.cols b{display:block;font-size:16px;line-height:22px;text-wrap:pretty}
+.cols li span{font-size:14px;line-height:20px;color:var(--mute)}
+.cols i{font-style:normal;font-size:13px;color:var(--teal-t);margin-left:4px;white-space:nowrap}
+.foot{padding-bottom:40px;font-size:14px;color:var(--faint);display:flex;flex-wrap:wrap;gap:10px 22px}
+@media (max-width:920px){
+  .wrap{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:16px;padding-bottom:48px}
+  h1{font-size:44px} .lead{font-size:18px}
+  .card{padding:22px}
+  .cols{grid-template-columns:minmax(0,1fr);gap:28px}
+}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture register register_once unregister identify reset get_distinct_id get_session_id startSessionRecording stopSessionRecording opt_in_capturing opt_out_capturing has_opted_out_capturing set_config".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_rSmjaBgCTVpeoZ4uNE7SBmyA5mBSHBGUWAxnZKjBFxm3', {
+  api_host: '/ingest',
+  ui_host: 'https://us.posthog.com',
+  persistence: 'memory',
+  person_profiles: 'identified_only',
+  capture_pageview: true,
+  capture_pageleave: true,
+  autocapture: true,
+  disable_surveys: true,
+  session_recording: { maskAllInputs: true },
+  before_send: function (e) { if (e && e.properties) e.properties.automated = navigator.webdriver === true; return e; }
+});
+</script>
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="/"><img src="/apple-touch-icon.png" alt="" width="32" height="32">ADHD Music</a>
+  <a class="q" href="/download">Download for Mac</a>
+</header>
+<main>
+<div class="wrap">
+  <div>
+    <h1>Build it<br>with us.</h1>
+    <p class="lead">Tell us what would help you focus, or what got in the way. The person who makes the app reads every idea, and the ones we build show up below.</p>
+  </div>
+  <div class="card">
+    <form id="idea-form" novalidate>
+      <label for="idea-text">Your idea</label>
+      <textarea id="idea-text" name="text" maxlength="2000" placeholder="A song style, a sound, a feature, something that got in the way…"></textarea>
+      <label for="idea-email">Email <span>(optional)</span></label>
+      <input id="idea-email" name="email" type="email" maxlength="200" autocomplete="email" placeholder="you@example.com" aria-describedby="idea-hint">
+      <p class="hint" id="idea-hint">Only if you’d like a reply.</p>
+      <div class="trap" aria-hidden="true"><label for="idea-site">Leave this empty</label><input id="idea-site" name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="say" id="idea-say" role="alert" hidden></p>
+      <button class="btn" id="idea-send" type="submit">Send idea</button>
+    </form>
+    <div class="done" id="idea-done" tabindex="-1" hidden>
+      <h2>Got it. Thank you.</h2>
+      <p>If we build it, you’ll see it on this page.</p>
+      <button class="again" id="idea-again" type="button">Send another idea</button>
+    </div>
+  </div>
+</div>
+<div class="board">
+  <h2>What we’re making</h2>
+  <div class="cols"><section><h3>Now</h3><ul><li><b>New songs for January</b><span>Plain loops, made for long focus</span></li></ul></section><section><h3>Next</h3><ul><li><b>Suggest an idea from the app</b><span>In the menu and in Settings</span></li></ul></section><section><h3>Shipped</h3><ul><li><b>Visualizer apps no longer pause the music</b><span>1.0.8 · December 27</span></li><li><b>Buy me a coffee</b><span>1.0.7 · December 19</span></li><li><b>Pauses when both earbuds are out</b><span>1.0.6 · December 8</span></li><li><b>Plays again when an earbud goes back in</b><span>1.0.5 · December 6</span></li></ul></section></div>
+</div>
+</main>
+<footer class="foot"><a class="q" href="/">Home</a><a class="q" href="/support?from=site-ideas">Buy me a coffee</a><a class="q" href="https://github.com/lazydevz-inc/adhd-music">GitHub</a><a class="q" href="/privacy">Privacy</a></footer>
+<script>
+(function () {
+  var D = document, $ = function (id) { return D.getElementById(id); };
+  var q = new URLSearchParams(location.search);
+  var from = /^[a-z0-9-]{1,40}$/.test(q.get('from') || '') ? q.get('from') : 'site-ideas';
+  var app = /^[0-9][0-9.]{0,15}$/.test(q.get('v') || '') ? q.get('v') : '';
+  var form = $('idea-form'), text = $('idea-text'), email = $('idea-email'), say = $('idea-say'), btn = $('idea-send'), done = $('idea-done');
+  function send(name) { try { if (window.posthog && window.posthog.capture) window.posthog.capture(name, { from: from }); } catch (e) {} }
+  function tell(msg, field) { say.textContent = msg; say.hidden = !msg; if (field) field.focus(); }
+  send('ideas_viewed');
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var t = text.value.trim(), m = email.value.trim();
+    if (t.length < 3) return tell('Write your idea first.', text);
+    if (m && !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(m)) return tell('Check the email address.', email);
+    tell('');
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch('/api/idea', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: t, email: m, from: from, app: app, website: $('idea-site').value }) })
+      .then(function (r) {
+        if (r.status === 429) return tell('That’s a lot of ideas at once. Send this one again in a few minutes.');
+        if (!r.ok) throw 0;
+        send('idea_sent');
+        form.reset(); form.hidden = true; done.hidden = false; done.focus();
+      })
+      .catch(function () { tell('It didn’t send. Your idea is still here, so try again.'); })
+      .then(function () { btn.disabled = false; btn.textContent = 'Send idea'; });
+  });
+  $('idea-again').addEventListener('click', function () { done.hidden = true; form.hidden = false; text.focus(); });
+})();
+</script>
+</body>
+</html>
